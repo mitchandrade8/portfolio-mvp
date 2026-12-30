@@ -7,11 +7,18 @@
     <title>Mitchell Andrade | Master Resume</title>
     <meta name="description" content="Master Resume of Mitchell Andrade — Software Engineer (Backend, Edge-AI, Cloud) &amp; Finance.">
     <link rel="canonical" href="https://mitchellandrade.com/resume" />
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mitchell Andrade">
+    <meta property="og:title" content="Mitchell Andrade | Master Resume">
+    <meta property="og:description" content="Master Resume of Mitchell Andrade — Software Engineer (Backend, Mobile CV, Edge-AI, Cloud) &amp; Finance.">
+    <meta property="og:url" content="https://mitchellandrade.com/resume">
+    <meta property="og:image" content="https://mitchellandrade.com/assets/images/og-preview.png?v=2">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" sizes="32x32" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="icon" type="image/png" sizes="192x192" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="apple-touch-icon" sizes="180x180" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 
     <script>
         (function () {
@@ -30,15 +37,15 @@
     <!-- Glassmorphic Navigation -->
     <header class="glass-nav">
         <nav class="container" aria-label="Primary Navigation">
-            <a href="index.html#about" class="logo">Mitchell Andrade</a>
+            <a href="/#about" class="logo">Mitchell Andrade</a>
             <div class="nav-right">
                 <ul class="nav-links">
-                    <li><a href="index.html#about">About</a></li>
-                    <li><a href="index.html#experience">Experience</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="index.html#economics">Economics</a></li>
-                    <li><a href="index.html#skills">Skills</a></li>
-                    <li><a href="resume.html" class="active">Resume</a></li>
+                    <li><a href="/#about">About</a></li>
+                    <li><a href="/#experience">Experience</a></li>
+                    <li><a href="/#projects">Projects</a></li>
+                    <li><a href="/#economics">Economics</a></li>
+                    <li><a href="/#skills">Skills</a></li>
+                    <li><a href="/resume" class="active">Resume</a></li>
                 </ul>
                 <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle Light / Dark Mode">
                     <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -127,9 +134,10 @@
                     <h3 class="resume-block-title">Technical Skills &amp; Certifications</h3>
                     <div class="resume-entry">
                         <ul>
-                            <li><strong>Languages:</strong> Python, C++, Java, Swift, Scala, SQL</li>
-                            <li><strong>Infrastructure &amp; Cloud:</strong> AWS, Docker, Kubernetes, Terraform</li>
-                            <li><strong>Data &amp; Machine Learning:</strong> PostgreSQL, MySQL, Supabase, PyTorch, TensorFlow</li>
+                            <li><strong>Languages:</strong> Python, C++, TypeScript, Java, Swift, Kotlin, Scala, SQL</li>
+                            <li><strong>Frameworks &amp; Mobile:</strong> React, React Native (Expo), SwiftUI, FastAPI, Flask, Tailwind CSS</li>
+                            <li><strong>Infrastructure &amp; Cloud:</strong> AWS, Vercel, Render, Docker, Kubernetes, Terraform, Supabase</li>
+                            <li><strong>Data &amp; Machine Learning:</strong> PostgreSQL, MySQL, PyTorch, TensorFlow, Apple Vision, YOLO / ONNX</li>
                             <li><strong>Certifications (In Progress):</strong> AWS Solutions Architect Associate, AWS Machine Learning Engineer Associate, Generative AI Engineer AWS</li>
                         </ul>
                     </div>
@@ -140,18 +148,29 @@
 
                     <div class="resume-entry">
                         <div class="resume-entry-top">
-                            <span class="resume-entry-title">LockedIn (Edge-AI Sports Analytics)</span>
-                            <span class="resume-entry-date">Mar 2026 &ndash; Oct 2026</span>
+                            <span class="resume-entry-title">Wall Productivity Board (Web, PWA, Apple Watch &amp; Wall TV Kiosk) &mdash; <a href="https://wall-productivity-board.vercel.app" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: none;">Live on Vercel &nearr;</a></span>
+                            <span class="resume-entry-date">Nov 2026 &ndash; Present</span>
                         </div>
                         <ul>
-                            <li>Engineered a multi-platform app and portable edge-AI hardware companion to automate basketball tracking.</li>
-                            <li>Configured an NVIDIA Jetson Orin Nano with dual IMX477 camera modules and a Raspberry Pi 5 AMOLED interface for local computer vision processing, bypassing cloud latency.</li>
+                            <li>Built a multi-device productivity, calendar, task management, 24-hour time tracking, and training platform using React 19, TypeScript, Tailwind CSS, and Supabase (PostgreSQL, Realtime &lt; 1s sync, Auth, 11 Deno Edge Functions), deployed on Vercel with a Raspberry Pi 5 HDMI-CEC kiosk mode and Vitest unit tests.</li>
+                            <li>Engineered a native SwiftUI iOS &amp; standalone Apple Watch companion (<code>WatchConnectivity</code>), QR/magic-link TV pairing (<code>tv-pair</code>), AI natural-language schedule intake (<code>intake-parse</code>), interactive Anatomical Muscle Map, AI Workout Coach &amp; Form Check Lab, and Apple Health / WHOOP wearable ingestion.</li>
                         </ul>
                     </div>
 
                     <div class="resume-entry">
                         <div class="resume-entry-top">
-                            <span class="resume-entry-title">AI Agent Dispatch Prototype</span>
+                            <span class="resume-entry-title">LockedIn (<code>LockedIn Go</code> Mobile App &amp; Edge-AI Sports Analytics)</span>
+                            <span class="resume-entry-date">Mar 2026 &ndash; Present</span>
+                        </div>
+                        <ul>
+                            <li>Pivoted mobile-first to build <strong>LockedIn Go</strong> in React Native, Expo, and TypeScript with custom native Swift (<code>VisionPoseExtractor.swift</code>, <code>HoopShotEngine.swift</code>) and Kotlin (<code>HoopShotEngine.kt</code>) on-device computer vision modules for real-time shot tracking, offline biomechanical form grading, interactive shot charts, and automated &plusmn;2s highlight clipping, paired with a FastAPI/YOLO analysis backend.</li>
+                            <li>Engineered the Phase 2 court-hardware companion on an NVIDIA Jetson Orin Nano (1TB NVMe) with dual IMX477 camera modules and Raspberry Pi 5 AMOLED kiosk interface, backed by a 6-table relational telemetry model.</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-top">
+                            <span class="resume-entry-title">AI Agent Dispatch Prototype &mdash; <a href="https://mitchellandrade.com/dispatch" style="color: var(--accent-blue); text-decoration: none;">Interactive Demo &nearr;</a></span>
                             <span class="resume-entry-date">Sep 2026</span>
                         </div>
                         <ul>
@@ -161,7 +180,7 @@
 
                     <div class="resume-entry">
                         <div class="resume-entry-top">
-                            <span class="resume-entry-title">Match Play (Web Application) &mdash; <a href="https://cspb3308-team-4.onrender.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); text-decoration: none;">Live on Render &nearr;</a></span>
+                            <span class="resume-entry-title">Match Play (Web Application) &mdash; <a href="https://cspb3308-team-4.onrender.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: none;">Live on Render &nearr;</a></span>
                             <span class="resume-entry-date">Sep 2026 &ndash; Nov 2026</span>
                         </div>
                         <ul>
@@ -250,9 +269,9 @@
             <p class="footer-detail">Colorado or remote &bull; Open to all U.S. locations</p>
             <div class="footer-actions">
                 <button type="button" class="btn btn-primary js-contact-assistant" data-contact-prompt="I'd like to schedule a meeting or consultation with Mitch.">Connect via AI Assistant</button>
-                <a href="index.html" class="btn btn-secondary">Back to Portfolio</a>
+                <a href="/" class="btn btn-secondary">Back to Portfolio</a>
             </div>
-            <p class="copyright">&copy; 2026 Mitchell Andrade.</p>
+            <p class="copyright">&copy; 2027 Mitchell Andrade.</p>
         </div>
     </footer>
 
@@ -322,7 +341,7 @@
         </div>
     </div>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=5"></script>
 </body>
 
 </html>

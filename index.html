@@ -13,13 +13,17 @@
     <meta property="og:description" content="Software engineer who speaks finance. Backend systems, Edge-AI, and fintech engineering.">
     <meta property="og:url" content="https://mitchellandrade.com/">
     <meta property="og:image" content="https://mitchellandrade.com/assets/images/og-preview.png?v=2">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mitchell Andrade | Software Engineer — Backend, AI &amp; FinTech">
+    <meta name="twitter:description" content="Software engineer who speaks finance. Backend systems, Mobile CV &amp; Edge-AI, and full-stack fintech engineering.">
+    <meta name="twitter:image" content="https://mitchellandrade.com/assets/images/og-preview.png?v=2">
 
     <!-- Brand Favicon & Apple Touch Icon (Cache-Busted) -->
     <link rel="icon" type="image/png" sizes="32x32" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="icon" type="image/png" sizes="192x192" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="apple-touch-icon" sizes="180x180" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
     <link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://mitchellandrade.com/apple-touch-icon.png?v=2">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 
     <script>
         (function () {
@@ -46,7 +50,7 @@
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#economics">Economics</a></li>
                     <li><a href="#skills">Skills</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="/resume">Resume</a></li>
                 </ul>
                 <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle Light / Dark Mode">
                     <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -89,7 +93,7 @@
 
                 <div class="hero-actions">
                     <button type="button" class="btn btn-primary js-contact-assistant" data-contact-prompt="I'd like to schedule a meeting or consultation with Mitch.">Contact Me</button>
-                    <a href="resume.html" class="btn btn-secondary">Interactive Resume</a>
+                    <a href="/resume" class="btn btn-secondary">Interactive Resume</a>
                     <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download PDF</a>
                     <button type="button" class="btn btn-ghost js-share-portfolio">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -140,12 +144,19 @@
                         </span>
                         <span class="status-row-state state-live">Live on AWS Lambda</span>
                     </a>
+                    <a href="#project-wallboard" class="status-row" data-jump-project="project-wallboard">
+                        <span class="status-row-name">
+                            <span class="pulse-dot pulse-live" aria-hidden="true"></span>
+                            Wall Productivity Board
+                        </span>
+                        <span class="status-row-state state-live">Live on Vercel &bull; Supabase &amp; Watch</span>
+                    </a>
                     <a href="#project-lockedin" class="status-row" data-jump-project="project-lockedin">
                         <span class="status-row-name">
-                            <span class="pulse-dot pulse-amber" aria-hidden="true"></span>
-                            LockedIn edge node
+                            <span class="pulse-dot pulse-live" aria-hidden="true"></span>
+                            LockedIn Go (Mobile-First)
                         </span>
-                        <span class="status-row-state state-amber">Field test pending</span>
+                        <span class="status-row-state state-live">iOS &amp; Android Native CV &bull; Jetson Phase 2</span>
                     </a>
                     <a href="#project-matchplay" class="status-row" data-jump-project="project-matchplay">
                         <span class="status-row-name">
@@ -338,8 +349,8 @@
 
             <div class="projects-toolbar">
                 <div class="filter-pills" role="group" aria-label="Filter projects by category">
-                    <button type="button" class="filter-pill active" data-filter="all">All Projects (5)</button>
-                    <button type="button" class="filter-pill" data-filter="edge">Edge-AI &amp; Hardware</button>
+                    <button type="button" class="filter-pill active" data-filter="all">All Projects (6)</button>
+                    <button type="button" class="filter-pill" data-filter="edge">Mobile &amp; Edge-AI</button>
                     <button type="button" class="filter-pill" data-filter="cloud">Cloud &amp; Agentic AI</button>
                     <button type="button" class="filter-pill" data-filter="fullstack">Full-Stack &amp; FinTech</button>
                     <button type="button" class="filter-pill" data-filter="realestate">Real Estate BI</button>
@@ -351,46 +362,46 @@
             </div>
 
             <!-- Project 1: LockedIn -->
-            <article id="project-lockedin" class="card featured-card" data-category="edge" data-skills="c++ python pytorch aws postgresql">
+            <article id="project-lockedin" class="card featured-card" data-category="edge fullstack" data-skills="typescript swift python c++ pytorch aws postgresql">
                 <div class="card-header">
-                    <h3>LockedIn</h3>
+                    <h3>LockedIn <span style="font-size: 0.85rem; font-weight: 500; color: var(--text-secondary);">| LockedIn Go (Mobile-First)</span></h3>
                     <div class="badge-group">
-                        <span class="status-pill status-progress"><span class="status-dot" aria-hidden="true"></span> In Progress</span>
-                        <span class="badge">Edge-AI Sports Analytics</span>
+                        <span class="status-pill status-live"><span class="status-dot" aria-hidden="true"></span> Active Build</span>
+                        <span class="badge">Mobile-First CV &amp; Edge-AI</span>
                     </div>
                 </div>
 
                 <div class="tech-stack-pills">
-                    <span class="tech-chip">C++</span>
-                    <span class="tech-chip">Python</span>
-                    <span class="tech-chip">PyTorch / TensorRT</span>
+                    <span class="tech-chip">React Native / Expo</span>
+                    <span class="tech-chip">Swift &amp; Kotlin CV</span>
+                    <span class="tech-chip">TypeScript</span>
+                    <span class="tech-chip">Python / FastAPI</span>
+                    <span class="tech-chip">PyTorch / YOLO</span>
                     <span class="tech-chip">Jetson Orin Nano</span>
-                    <span class="tech-chip">Raspberry Pi 5</span>
-                    <span class="tech-chip">AWS S3 &amp; Firehose</span>
                 </div>
 
                 <p class="project-desc">
-                    Shot tracking and highlight clipping that run on the court, not in the cloud&mdash;delivering real-time basketball analytics locally while bypassing cloud latency.
+                    Pivoted mobile-first with <strong>LockedIn Go</strong>&mdash;bringing real-time basketball shot tracking, offline biomechanical form grading, and auto-clipped highlights directly to iPhone and Android today, while keeping the Jetson Orin Nano stereo rig as a drop-in Phase 2 court hardware companion.
                 </p>
 
                 <div class="pbr-grid">
                     <div class="pbr-box">
                         <span class="pbr-label">Problem</span>
-                        <p>Automated shot logging usually requires continuous raw video upload, which is slow, bandwidth-heavy, and expensive at scale.</p>
+                        <p>Automated basketball shot tracking and form grading normally requires expensive dedicated court hardware or slow raw-video cloud uploads, creating a high barrier to everyday player adoption.</p>
                     </div>
                     <div class="pbr-box">
                         <span class="pbr-label">Built</span>
-                        <p>A dual-camera IMX477 stereo rig on a Jetson Orin Nano (1TB NVMe), FOV calibration tooling, a 6-table relational schema, and an AWS telemetry pipeline.</p>
+                        <p>Pivoted mobile-first with <strong>LockedIn Go</strong> (<code>React Native + Expo + TypeScript</code>) featuring custom native <strong>Swift</strong> (<code>HoopShotEngine.swift</code>, <code>VisionPoseExtractor.swift</code>) and <strong>Kotlin</strong> (<code>HoopShotEngine.kt</code>, <code>PoseExtractor.kt</code>) on-device CV modules, offline biomechanical Form Lab, auto <code>&plusmn;2s</code> highlight clipping, FastAPI/YOLO backend, and the pre-built Jetson Orin Nano + dual IMX477 hardware rig (Phases 0&ndash;6).</p>
                     </div>
                     <div class="pbr-box">
                         <span class="pbr-label">Result</span>
-                        <p>Edge inference filters video locally, cutting projected cloud ingress by up to 50% ahead of live Milestone 01 court testing.</p>
+                        <p>On-device shot tracking (<code>IDLE &rarr; IN_FLIGHT_ABOVE_RIM &rarr; RESOLVING_AT_RIM</code>), interactive half-court shot charts, and offline form coaching run directly on iPhone &amp; Android today&mdash;with the Jetson Orin Nano rig retained as a drop-in Phase 2 <code>FrameSource</code> gym companion.</p>
                     </div>
                 </div>
 
                 <div class="project-actions-row">
                     <button type="button" class="drawer-toggle-btn" aria-expanded="false" aria-controls="drawer-lockedin">
-                        <span>Inspect 8 Build Phases &amp; 21 Artifacts</span>
+                        <span>Inspect 9 Build Phases &amp; 21 Artifacts</span>
                         <svg class="drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <polyline points="6 9 12 15 18 9"></polyline>
                         </svg>
@@ -627,28 +638,110 @@
                             </div>
                         </div>
 
-                        <!-- Milestone 01 -->
-                        <div class="milestone-banner upcoming-milestone">
+                        <!-- Milestone 01: Mobile-First Pivot -->
+                        <div class="milestone-banner">
                             <div class="milestone-top">
-                                <span class="milestone-pill">Milestone 01 &bull; Coming Soon</span>
-                                <span class="milestone-date">Target: Live Court MVP Smoke Test</span>
+                                <span class="milestone-pill">Milestone 01 &bull; Active Pivot</span>
+                                <span class="milestone-date">LockedIn Go &bull; iOS &amp; Android (v1.3.0)</span>
                             </div>
-                            <h4>End-to-End MVP Field Test: Capture, Edge Inference &amp; Cloud Sync</h4>
-                            <p>Full-stack integration test uniting the assembled Jetson Orin Nano, dual IMX477 cameras, and baseline software pipeline on a live court to audit real-world latency bottlenecks.</p>
+                            <h4>LockedIn Go Mobile-First Launch (Native On-Device CV)</h4>
+                            <p>Shifted execution from dedicated court hardware to mobile-first distribution so players only need their phone on a tripod. Built custom Expo native modules (<code>lockedin-cv</code>) in Swift/Apple Vision and Kotlin for live shot state tracking, 1-tap rim lock &amp; auto-framing, offline biomechanical Form Lab with drill prescriptions, interactive half-court shot charts, thermal guardrails, voice callouts, and a FastAPI/Docker/Railway video analysis backend.</p>
                             <div class="milestone-metrics">
-                                <span class="metric-chip">Dual-Camera Live Capture</span>
-                                <span class="metric-chip">Baseline Edge Pipeline</span>
-                                <span class="metric-chip">Video &amp; Telemetry Upload</span>
-                                <span class="metric-chip">Pre-Polish Bottleneck Audit</span>
+                                <span class="metric-chip">Swift &amp; Kotlin Native CV</span>
+                                <span class="metric-chip">Offline Form Lab &amp; Pose</span>
+                                <span class="metric-chip">Auto &plusmn;2s Highlight Clips</span>
+                                <span class="metric-chip">FastAPI &amp; Railway Backend</span>
                             </div>
                         </div>
 
-                        <!-- Phase 7 -->
+                        <!-- Phase 7: Hardware Companion -->
                         <div class="phase future-phase">
                             <div class="phase-indicator"></div>
                             <div class="phase-details">
-                                <h4>Phase 7: Post-Test Optimization, TensorRT &amp; UI Refinement</h4>
-                                <p>Compiling PyTorch vision models into quantized TensorRT engines for deterministic real-time FPS, hardening edge-to-cloud retry logic, and polishing the Raspberry Pi 5 touch UI.</p>
+                                <h4>Phase 7 (Hardware Phase 2): Jetson Orin Nano Court Companion &amp; TensorRT</h4>
+                                <p>Capture is abstracted behind <code>FrameSource</code> so the assembled Jetson Orin Nano, dual IMX477 stereo cameras, and Raspberry Pi 5 kiosk drop back in via <code>source.kind = "csi"</code> with quantized TensorRT engines for fixed multi-camera gym deployments.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: Wall Productivity Board -->
+            <article id="project-wallboard" class="card featured-card" data-category="fullstack cloud" data-skills="typescript swift postgresql firebase aws">
+                <div class="card-header">
+                    <h3>Wall Productivity Board <span style="font-size: 0.85rem; font-weight: 500; color: var(--text-secondary);">| Web, PWA, Watch &amp; Wall Kiosk</span></h3>
+                    <div class="badge-group">
+                        <span class="status-pill status-live"><span class="status-dot" aria-hidden="true"></span> Live on Vercel</span>
+                        <span class="badge">Full-Stack &amp; Companion Apps</span>
+                    </div>
+                </div>
+
+                <div class="tech-stack-pills">
+                    <span class="tech-chip">React 19</span>
+                    <span class="tech-chip">TypeScript</span>
+                    <span class="tech-chip">Supabase Realtime</span>
+                    <span class="tech-chip">SwiftUI (iOS &amp; Watch)</span>
+                    <span class="tech-chip">Tailwind CSS</span>
+                    <span class="tech-chip">Gemini AI</span>
+                    <span class="tech-chip">Vercel</span>
+                    <span class="tech-chip">Raspberry Pi 5</span>
+                </div>
+
+                <p class="project-desc">
+                    A real-time multi-device productivity, calendar, task management, 24-hour time tracking, and training command center&mdash;syncing in under 1 second across a 32-inch Samsung Wall TV kiosk (Raspberry Pi 5), Mac web app, iPhone PWA, and standalone SwiftUI Apple Watch companion.
+                </p>
+
+                <div class="pbr-grid">
+                    <div class="pbr-box">
+                        <span class="pbr-label">Problem</span>
+                        <p>Calendar events, daily tasks, billable work hours, deep-focus timers, and workout logs live in disconnected apps&mdash;making it hard to see an entire 24-hour day, stay locked in, and review training consistency in one glance.</p>
+                    </div>
+                    <div class="pbr-box">
+                        <span class="pbr-label">Built</span>
+                        <p>Full-stack <strong>React 19 + TypeScript + Supabase</strong> platform (PostgreSQL, Realtime, Auth, 11 Deno Edge Functions) with an 11-category 24h time tracker, live cross-device timer, Week/Month calendar with <code>.ics</code> import &amp; conflict detection, AI schedule intake (<code>intake-parse</code>), QR/magic-link TV pairing (<code>tv-pair</code>), standalone <strong>SwiftUI iOS &amp; watchOS</strong> companion (<code>WatchConnectivity</code>), plus an AI <strong>Workout Coach</strong>, <strong>Anatomical Muscle Map</strong>, <strong>Form Check Lab</strong>, and Apple Health / WHOOP ingestion.</p>
+                    </div>
+                    <div class="pbr-box">
+                        <span class="pbr-label">Result</span>
+                        <p>Deployed live on Vercel (<code>wall-productivity-board.vercel.app</code>) with <code>&lt; 1s</code> cross-device sync, code-split Vite bundle (<code>771 kB &rarr; 150 kB</code> entry / <code>35.7 kB</code> gzip), Vitest unit test suite, and automated scheduled recap emails.</p>
+                    </div>
+                </div>
+
+                <div class="project-actions-row">
+                    <button type="button" class="drawer-toggle-btn" aria-expanded="false" aria-controls="drawer-wallboard">
+                        <span>Inspect 3 Architecture Phases</span>
+                        <svg class="drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="project-quick-links">
+                        <a href="https://wall-productivity-board.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Live App &nearr;</a>
+                        <a href="/resume" class="btn btn-secondary btn-sm">View in Resume</a>
+                    </div>
+                </div>
+
+                <div id="drawer-wallboard" class="phases-drawer">
+                    <div class="phases-container">
+                        <div class="phase active-phase">
+                            <div class="phase-indicator"></div>
+                            <div class="phase-details">
+                                <h4>Phase 1: Real-Time Wall Kiosk, Calendar &amp; 24h Time-Tracking Engine</h4>
+                                <p>11-category time accounting with Ventures client billing rates and CSV export, persistent live count-up timer synced across devices, Work/Errands task buckets with pinned countdown reminders, consistency heatmap walls, Week/Month calendar with conflict detection, and Raspberry Pi 5 HDMI-CEC sleep/wake kiosk standby control.</p>
+                            </div>
+                        </div>
+
+                        <div class="phase active-phase">
+                            <div class="phase-indicator"></div>
+                            <div class="phase-details">
+                                <h4>Phase 2: Supabase Cloud, 11 Edge Functions, AI Intake &amp; QR TV Pairing</h4>
+                                <p>Row-Level Security PostgreSQL schema powering 11 Deno Edge Functions including <code>intake-parse</code> (Gemini natural-language schedule planning with daily quota RPC), <code>fetch-ics</code> (SSRF-guarded calendar feed importer), <code>tv-pair</code> (SHA-256 secret hashing + magic-link wall TV handoff), and <code>recap-coach</code> / <code>scheduled-recap-email</code> cron automation. Hardened with Vitest unit tests and code-split Vite vendor chunks.</p>
+                            </div>
+                        </div>
+
+                        <div class="phase active-phase">
+                            <div class="phase-indicator"></div>
+                            <div class="phase-details">
+                                <h4>Phase 3: Native SwiftUI Apple Watch Companion, Training Log &amp; Form Check Lab</h4>
+                                <p>Zero-dependency <code>WallBoardCompanion</code> iOS + standalone watchOS app featuring a count-up progress ring, Taptic haptics, on-wrist 2-tap focus scoring, and instant Wall TV Lock-In sync. Expanded with <code>WorkoutsView</code>, interactive <code>AnatomicalMuscleMap</code>, AI <code>workout-coach</code> Edge Function, video-keyframe <code>FormCheckLab</code>, and Apple Health / WHOOP OAuth wearable ingestion.</p>
                             </div>
                         </div>
                     </div>
@@ -773,7 +866,7 @@
             </article>
 
             <!-- Project 3: Match Play -->
-            <article id="project-matchplay" class="card featured-card" data-category="fullstack" data-skills="python postgresql aws sql">
+            <article id="project-matchplay" class="card featured-card" data-category="fullstack" data-skills="typescript python postgresql aws sql">
                 <div class="card-header">
                     <h3>Match Play <span style="font-size: 0.85rem; font-weight: 500; color: var(--text-secondary);">| CU Boulder CSPB 3308</span></h3>
                     <div class="badge-group">
@@ -819,7 +912,7 @@
                     </button>
                     <div class="project-quick-links">
                         <a href="https://cspb3308-team-4.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Live App &nearr;</a>
-                        <a href="resume.html" class="btn btn-secondary btn-sm">View in Resume</a>
+                        <a href="/resume" class="btn btn-secondary btn-sm">View in Resume</a>
                         <a href="https://github.com/mitchandrade8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Profile</a>
                     </div>
                 </div>
@@ -1093,7 +1186,7 @@
                     </button>
                     <div class="project-quick-links">
                         <a href="#economics" class="btn btn-primary btn-sm js-open-sim" data-sim-tab="realestate">Simulate Valuation &amp; IRR</a>
-                        <a href="resume.html" class="btn btn-secondary btn-sm">View in Resume</a>
+                        <a href="/resume" class="btn btn-secondary btn-sm">View in Resume</a>
                         <a href="https://github.com/mitchandrade8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Profile</a>
                     </div>
                 </div>
@@ -1196,8 +1289,8 @@
                         </svg>
                     </button>
                     <div class="project-quick-links">
-                        <a href="dispatch.html" class="btn btn-primary btn-sm">Try Interactive Demo &amp; Guide</a>
-                        <a href="resume.html" class="btn btn-secondary btn-sm">View in Resume</a>
+                        <a href="/dispatch" class="btn btn-primary btn-sm">Try Interactive Demo &amp; Guide</a>
+                        <a href="/resume" class="btn btn-secondary btn-sm">View in Resume</a>
                     </div>
                 </div>
 
@@ -1549,6 +1642,7 @@
                     <h3>Languages</h3>
                     <div class="skill-pills-wrap">
                         <button type="button" class="skill-pill" data-skill="python">Python</button>
+                        <button type="button" class="skill-pill" data-skill="typescript">TypeScript / React</button>
                         <button type="button" class="skill-pill" data-skill="c++">C++</button>
                         <button type="button" class="skill-pill" data-skill="java">Java</button>
                         <button type="button" class="skill-pill" data-skill="swift">Swift / SwiftUI</button>
@@ -1599,7 +1693,7 @@
                 <button type="button" class="btn btn-primary js-contact-assistant" data-contact-prompt="I'd like to schedule a meeting or consultation with Mitch.">Connect via AI Assistant</button>
                 <a href="https://www.linkedin.com/in/mitchandrade/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
                 <a href="https://github.com/mitchandrade8" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-                <a href="resume.html" class="btn btn-secondary">Interactive Resume</a>
+                <a href="/resume" class="btn btn-secondary">Interactive Resume</a>
                 <button type="button" class="btn btn-ghost js-share-portfolio">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
@@ -1609,7 +1703,7 @@
                     <span class="js-share-label">Share Portfolio</span>
                 </button>
             </div>
-            <p class="copyright">&copy; 2026 Mitchell Andrade.</p>
+            <p class="copyright">&copy; 2027 Mitchell Andrade.</p>
         </div>
     </footer>
 
@@ -1703,7 +1797,7 @@
         </div>
     </div>
 
-    <script src="script.js?v=4"></script>
+    <script src="script.js?v=5"></script>
 </body>
 
 </html>

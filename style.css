@@ -2642,26 +2642,131 @@ footer {
 }
 
 @media print {
+    @page {
+        size: letter;
+        margin: 0.30in 0.40in;
+    }
+
     .glass-nav,
     .chat-widget-container,
     .resume-mode-bar,
     .resume-hero,
+    .pdf-viewer-card,
     footer {
         display: none !important;
     }
 
-    body {
-        background: #ffffff;
-        color: #000000;
+    body,
+    html {
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 8.2pt;
+        line-height: 1.22;
+    }
+
+    .container {
+        max-width: none !important;
+        padding: 0 !important;
     }
 
     .resume-main {
-        padding: 0;
+        padding: 0 !important;
     }
 
     .card.resume-sheet {
-        box-shadow: none;
-        border: none;
-        padding: 0;
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+    }
+
+    .resume-doc-header {
+        border-bottom: 1.5px solid #111827 !important;
+        padding-bottom: 0.32rem !important;
+        margin-bottom: 0.40rem !important;
+    }
+
+    .resume-doc-name {
+        font-size: 16pt !important;
+        color: #111827 !important;
+        margin-bottom: 0.08rem !important;
+    }
+
+    .resume-doc-contact {
+        font-size: 8.1pt !important;
+        color: #374151 !important;
+    }
+
+    .resume-doc-header .btn {
+        background: transparent !important;
+        border: 1px solid #cbd5e1 !important;
+        color: #0066cc !important;
+        padding: 0.12rem 0.42rem !important;
+        font-size: 7.7pt !important;
+        box-shadow: none !important;
+    }
+
+    .resume-block {
+        margin-bottom: 0.42rem !important;
+    }
+
+    .resume-block-title {
+        font-size: 8.8pt !important;
+        color: #0066cc !important;
+        border-bottom: 1px solid #d1d5db !important;
+        padding-bottom: 0.10rem !important;
+        margin-bottom: 0.24rem !important;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .resume-entry {
+        margin-bottom: 0.28rem !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .resume-entry-top {
+        margin-bottom: 0.04rem !important;
+    }
+
+    .resume-entry-title {
+        font-size: 8.7pt !important;
+        color: #111827 !important;
+    }
+
+    .resume-entry-date {
+        font-size: 7.8pt !important;
+        color: #374151 !important;
+    }
+
+    .resume-entry-sub {
+        font-size: 8.0pt !important;
+        color: #374151 !important;
+    }
+
+    .resume-entry ul {
+        margin: 0.10rem 0 0 0.98rem !important;
+        padding: 0 !important;
+    }
+
+    .resume-entry li {
+        font-size: 7.9pt !important;
+        line-height: 1.24 !important;
+        color: #1f2937 !important;
+        margin-bottom: 0.08rem !important;
+    }
+
+    .resume-entry code {
+        font-size: 7.3pt !important;
+        background: #f3f4f6 !important;
+        color: #111827 !important;
+        padding: 0 0.16rem !important;
+    }
+
+    .resume-sheet a {
+        color: #0066cc !important;
     }
 }
